@@ -60,7 +60,7 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero__grid">
           <div className="hero__copy">
-            <p className="eyebrow">{SITE.branches.join(" and ")} · Back to school</p>
+            <p className="eyebrow">{SITE.branches.join(" and ")}</p>
             <h1>
               School supplies, <em>ordered from home.</em>
             </h1>
