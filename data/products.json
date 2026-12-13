@@ -1,0 +1,1777 @@
+[
+ {
+  "id": 0,
+  "slug": "atlas-kidz-clay-100g",
+  "name": "Atlas Kidz Clay 100g",
+  "category": "clay-art",
+  "price": 245,
+  "image": "hd-original-000.webp"
+ },
+ {
+  "id": 1,
+  "slug": "multicolour-modeling-clay-pack",
+  "name": "Multicolour Modeling Clay Pack",
+  "category": "clay-art",
+  "price": 320,
+  "image": "hd-original-001.webp"
+ },
+ {
+  "id": 2,
+  "slug": "modeling-clay-set-with-tools",
+  "name": "Modeling Clay Set with Tools",
+  "category": "clay-art",
+  "price": 280,
+  "image": "hd-original-002.webp"
+ },
+ {
+  "id": 3,
+  "slug": "atlas-kidz-clay-6-colours",
+  "name": "Atlas Kidz Clay 6 Colours",
+  "category": "clay-art",
+  "price": 200,
+  "image": "hd-original-003.webp"
+ },
+ {
+  "id": 4,
+  "slug": "atlas-arrow-a1-mathematical-box-9-pieces",
+  "name": "Atlas Arrow A1 Mathematical Box 9 Pieces",
+  "category": "math-instruments",
+  "price": 700,
+  "image": "hd-original-004.webp"
+ },
+ {
+  "id": 5,
+  "slug": "atlas-arrow-a2-mathematical-box-8-pieces",
+  "name": "Atlas Arrow A2 Mathematical Box 8 Pieces",
+  "category": "math-instruments",
+  "price": 620,
+  "image": "hd-original-005.webp"
+ },
+ {
+  "id": 6,
+  "slug": "new-max-mathematical-set-9-pieces",
+  "name": "New Max Mathematical Set 9 Pieces",
+  "category": "math-instruments",
+  "price": 420,
+  "image": "hd-original-006.webp"
+ },
+ {
+  "id": 7,
+  "slug": "nataraj-construct-mathematical-instruments-set",
+  "name": "Nataraj Construct Mathematical Instruments Set",
+  "category": "math-instruments",
+  "price": 990,
+  "image": "hd-original-007.webp"
+ },
+ {
+  "id": 8,
+  "slug": "drawing-compass-with-pencil",
+  "name": "Drawing Compass with Pencil",
+  "category": "math-instruments",
+  "price": 175,
+  "image": "hd-original-008.webp"
+ },
+ {
+  "id": 9,
+  "slug": "180-protractor",
+  "name": "180° Protractor",
+  "category": "math-instruments",
+  "price": 40,
+  "image": "hd-original-009.webp"
+ },
+ {
+  "id": 10,
+  "slug": "atlas-pro-stapler-at-9902-no-10",
+  "name": "Atlas Pro Stapler AT-9902 No.10",
+  "category": "office-stationery",
+  "price": 245,
+  "image": "hd-original-010.webp"
+ },
+ {
+  "id": 11,
+  "slug": "atlas-pro-quick-loading-stapler-at-45",
+  "name": "Atlas Pro Quick-Loading Stapler AT-45",
+  "category": "office-stationery",
+  "price": 550,
+  "image": "hd-original-011.webp"
+ },
+ {
+  "id": 12,
+  "slug": "atlas-pro-mini-stapler-at-9923",
+  "name": "Atlas Pro Mini Stapler AT-9923",
+  "category": "office-stationery",
+  "price": 195,
+  "image": "hd-original-012.webp"
+ },
+ {
+  "id": 13,
+  "slug": "atlas-pro-staples-no-369",
+  "name": "Atlas Pro Staples No.369",
+  "category": "office-stationery",
+  "price": 95,
+  "image": "hd-original-013.webp"
+ },
+ {
+  "id": 14,
+  "slug": "atlas-pro-staples-no-10-1000-pcs",
+  "name": "Atlas Pro Staples No.10 1000 pcs",
+  "category": "office-stationery",
+  "price": 50,
+  "image": "hd-original-014.webp"
+ },
+ {
+  "id": 15,
+  "slug": "atlas-pro-paper-punch-at-9952",
+  "name": "Atlas Pro Paper Punch AT-9952",
+  "category": "office-stationery",
+  "price": 430,
+  "image": "hd-original-015.webp"
+ },
+ {
+  "id": 16,
+  "slug": "atlas-pocket-calculator-at-207-k-8-digit",
+  "name": "Atlas Pocket Calculator AT-207-K 8 Digit",
+  "category": "calculators",
+  "price": 1230,
+  "image": "hd-original-016.webp"
+ },
+ {
+  "id": 17,
+  "slug": "atlas-desktop-calculator-at-2210a-12-digit",
+  "name": "Atlas Desktop Calculator AT-2210A 12 Digit",
+  "category": "calculators",
+  "price": 1900,
+  "image": "hd-original-017.webp"
+ },
+ {
+  "id": 18,
+  "slug": "atlas-desktop-calculator-at-2449c-12-digit",
+  "name": "Atlas Desktop Calculator AT-2449C 12 Digit",
+  "category": "calculators",
+  "price": 1945,
+  "image": "hd-original-018.webp"
+ },
+ {
+  "id": 19,
+  "slug": "atlas-smart-highlighter",
+  "name": "Atlas Smart Highlighter",
+  "category": "highlighters",
+  "price": 150,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Purple",
+    "Green",
+    "Pink",
+    "Luminous Green",
+    "Blue",
+    "Yellow"
+   ]
+  },
+  "image": "hd-original-019.webp"
+ },
+ {
+  "id": 20,
+  "slug": "atlas-half-size-colour-pencils-12-colours",
+  "name": "Atlas Half Size Colour Pencils 12 Colours",
+  "category": "clay-art",
+  "price": 275,
+  "image": "hd-original-020.webp"
+ },
+ {
+  "id": 21,
+  "slug": "atlas-colour-pencils-6-colours",
+  "name": "Atlas Colour Pencils 6 Colours",
+  "category": "clay-art",
+  "price": 270,
+  "image": "hd-original-021.webp"
+ },
+ {
+  "id": 22,
+  "slug": "atlas-full-size-colour-pencils-12-colours",
+  "name": "Atlas Full Size Colour Pencils 12 Colours",
+  "category": "clay-art",
+  "price": 490,
+  "image": "hd-original-022.webp"
+ },
+ {
+  "id": 23,
+  "slug": "atlas-colour-sparx-bi-colour-pencils",
+  "name": "Atlas Colour Sparx Bi-Colour Pencils",
+  "category": "clay-art",
+  "price": 700,
+  "image": "hd-original-023.webp"
+ },
+ {
+  "id": 24,
+  "slug": "atlas-pastels-24-colours",
+  "name": "Atlas Pastels 24 Colours",
+  "category": "clay-art",
+  "price": 390,
+  "image": "hd-original-024.webp"
+ },
+ {
+  "id": 25,
+  "slug": "atlas-pastels-with-free-finger-paint-tub",
+  "name": "Atlas Pastels with Free Finger Paint Tub",
+  "category": "clay-art",
+  "price": 375,
+  "image": "hd-original-025.webp"
+ },
+ {
+  "id": 26,
+  "slug": "atlas-pastels-12-colours",
+  "name": "Atlas Pastels 12 Colours",
+  "category": "clay-art",
+  "price": 215,
+  "image": "hd-original-026.webp"
+ },
+ {
+  "id": 27,
+  "slug": "doms-oil-pastels-12-shades",
+  "name": "DOMS Oil Pastels 12 Shades",
+  "category": "clay-art",
+  "price": 290,
+  "image": "hd-original-027.webp"
+ },
+ {
+  "id": 28,
+  "slug": "atlas-water-colour-tubes-12-colours",
+  "name": "Atlas Water Colour Tubes 12 Colours",
+  "category": "clay-art",
+  "price": 1050,
+  "image": "hd-original-028.webp"
+ },
+ {
+  "id": 29,
+  "slug": "atlas-water-colour-palette-with-brush-12-colours",
+  "name": "Atlas Water Colour Palette with Brush 12 Colours",
+  "category": "clay-art",
+  "price": 375,
+  "image": "hd-original-029.webp"
+ },
+ {
+  "id": 30,
+  "slug": "vneeds-water-colours-16-colours",
+  "name": "Vneeds Water Colours 16 Colours",
+  "category": "clay-art",
+  "price": 350,
+  "image": "hd-original-030.webp"
+ },
+ {
+  "id": 31,
+  "slug": "a5-transparent-book-cover",
+  "name": "A5 Transparent Book Cover",
+  "category": "book-covers",
+  "price": 35,
+  "image": "hd-original-031.webp"
+ },
+ {
+  "id": 32,
+  "slug": "cr-transparent-book-cover",
+  "name": "CR Transparent Book Cover",
+  "category": "book-covers",
+  "price": 45,
+  "image": "hd-original-032.webp"
+ },
+ {
+  "id": 33,
+  "slug": "transparent-polythene-roll-5m",
+  "name": "Transparent Polythene Roll 5m",
+  "category": "book-covers",
+  "price": 200,
+  "image": "hd-original-033.webp"
+ },
+ {
+  "id": 34,
+  "slug": "atlas-glue-pen",
+  "name": "Atlas Glue Pen",
+  "category": "glue-adhesives",
+  "price": 110,
+  "image": "hd-original-034.webp"
+ },
+ {
+  "id": 35,
+  "slug": "atlas-binder-glue-200g",
+  "name": "Atlas Binder Glue 200g",
+  "category": "glue-adhesives",
+  "price": 300,
+  "image": "hd-original-035.webp"
+ },
+ {
+  "id": 36,
+  "slug": "atlas-binder-glue-small-jar",
+  "name": "Atlas Binder Glue Small Jar",
+  "category": "glue-adhesives",
+  "price": 100,
+  "image": "hd-original-036.webp"
+ },
+ {
+  "id": 37,
+  "slug": "atlas-glue-stick",
+  "name": "Atlas Glue Stick",
+  "category": "glue-adhesives",
+  "price": 155,
+  "image": "hd-original-037.webp"
+ },
+ {
+  "id": 38,
+  "slug": "atlas-binder-glue-500g",
+  "name": "Atlas Binder Glue 500g",
+  "category": "glue-adhesives",
+  "price": 600,
+  "image": "hd-original-038.webp"
+ },
+ {
+  "id": 39,
+  "slug": "atlas-liquid-glue",
+  "name": "Atlas Liquid Glue",
+  "category": "glue-adhesives",
+  "price": 240,
+  "image": "hd-original-039.webp"
+ },
+ {
+  "id": 40,
+  "slug": "max-pen",
+  "name": "Max Pen",
+  "category": "pens",
+  "price": 25,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "hd-original-040.webp"
+ },
+ {
+  "id": 41,
+  "slug": "atlas-chooty-t",
+  "name": "Atlas Chooty T",
+  "category": "pens",
+  "price": 25,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "hd-original-041.webp"
+ },
+ {
+  "id": 42,
+  "slug": "atlas-chooty",
+  "name": "Atlas Chooty",
+  "category": "pens",
+  "price": 35,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "hd-original-042.webp"
+ },
+ {
+  "id": 43,
+  "slug": "atlas-sharp",
+  "name": "Atlas Sharp",
+  "category": "pens",
+  "price": 30,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "hd-original-043.webp"
+ },
+ {
+  "id": 44,
+  "slug": "atlas-glyde",
+  "name": "Atlas Glyde",
+  "category": "pens",
+  "price": 40,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "hd-original-044.webp"
+ },
+ {
+  "id": 45,
+  "slug": "multicolour-pen-set",
+  "name": "Multicolour Pen Set",
+  "category": "pens",
+  "price": 125,
+  "image": "hd-original-045.webp"
+ },
+ {
+  "id": 46,
+  "slug": "mango-multicolour-pen-set",
+  "name": "Mango Multicolour Pen Set",
+  "category": "pens",
+  "price": 125,
+  "image": "hd-original-046.webp"
+ },
+ {
+  "id": 47,
+  "slug": "atlas-chooty-t-multicolour-pen-set",
+  "name": "Atlas Chooty T Multicolour Pen Set",
+  "category": "pens",
+  "price": 125,
+  "image": "hd-original-047.webp"
+ },
+ {
+  "id": 48,
+  "slug": "atlas-colour-pens-6-colours",
+  "name": "Atlas Colour Pens 6 Colours",
+  "category": "pens",
+  "price": 270,
+  "image": "hd-original-048.webp"
+ },
+ {
+  "id": 49,
+  "slug": "atlas-colour-pens-12-colours",
+  "name": "Atlas Colour Pens 12 Colours",
+  "category": "pens",
+  "price": 470,
+  "image": "hd-original-049.webp"
+ },
+ {
+  "id": 50,
+  "slug": "atlas-master-writer-hb-yellow-pencil",
+  "name": "Atlas Master Writer HB Yellow Pencil",
+  "category": "pencils",
+  "price": 40,
+  "image": "hd-original-050.webp"
+ },
+ {
+  "id": 51,
+  "slug": "apsara-platinum-extra-dark-pencil",
+  "name": "Apsara Platinum Extra Dark Pencil",
+  "category": "pencils",
+  "price": 40,
+  "image": "hd-original-051.webp"
+ },
+ {
+  "id": 52,
+  "slug": "mypal-school-mate-hb-pencil",
+  "name": "MyPal School Mate HB Pencil",
+  "category": "pencils",
+  "price": 40,
+  "image": "hd-original-052.webp"
+ },
+ {
+  "id": 53,
+  "slug": "nataraj-drawing-pencil",
+  "name": "Nataraj Drawing Pencil",
+  "category": "pencils",
+  "price": 50,
+  "options": {
+   "label": "Grade",
+   "values": [
+    "1B",
+    "2B",
+    "3B",
+    "4B",
+    "5B",
+    "6B"
+   ]
+  },
+  "image": "hd-original-053.webp"
+ },
+ {
+  "id": 54,
+  "slug": "labubu-extensible-pencil",
+  "name": "Labubu Extensible Pencil",
+  "category": "pencils",
+  "price": 80,
+  "image": "hd-original-054.webp"
+ },
+ {
+  "id": 55,
+  "slug": "atlas-big-mistakes-eraser-large",
+  "name": "Atlas Big Mistakes Eraser Large",
+  "category": "erasers-sharpeners",
+  "price": 40,
+  "image": "hd-original-055.webp"
+ },
+ {
+  "id": 56,
+  "slug": "atlas-big-mistakes-eraser-small",
+  "name": "Atlas Big Mistakes Eraser Small",
+  "category": "erasers-sharpeners",
+  "price": 25,
+  "image": "hd-original-056.webp"
+ },
+ {
+  "id": 57,
+  "slug": "standard-pencil-sharpener",
+  "name": "Standard Pencil Sharpener",
+  "category": "erasers-sharpeners",
+  "price": 25,
+  "image": "hd-original-057.webp"
+ },
+ {
+  "id": 58,
+  "slug": "atlas-grip-pencil-sharpener",
+  "name": "Atlas Grip Pencil Sharpener",
+  "category": "erasers-sharpeners",
+  "price": 105,
+  "image": "hd-original-058.webp"
+ },
+ {
+  "id": 59,
+  "slug": "atlas-magic-pencil-sharpener",
+  "name": "Atlas Magic Pencil Sharpener",
+  "category": "erasers-sharpeners",
+  "price": 85,
+  "image": "hd-original-059.webp"
+ },
+ {
+  "id": 60,
+  "slug": "atlas-cr-40-pages-single-rule",
+  "name": "Atlas CR 40 Pages – Single Rule",
+  "category": "cr-books",
+  "price": 95,
+  "was": 115,
+  "image": "cr-40-single.webp"
+ },
+ {
+  "id": 61,
+  "slug": "atlas-cr-40-pages-square-rule",
+  "name": "Atlas CR 40 Pages – Square Rule",
+  "category": "cr-books",
+  "price": 95,
+  "was": 115,
+  "image": "cr-40-square.webp"
+ },
+ {
+  "id": 62,
+  "slug": "atlas-cr-80-pages-single-rule",
+  "name": "Atlas CR 80 Pages – Single Rule",
+  "category": "cr-books",
+  "price": 145,
+  "was": 180,
+  "image": "cr-80-single.webp"
+ },
+ {
+  "id": 63,
+  "slug": "atlas-cr-80-pages-square-rule",
+  "name": "Atlas CR 80 Pages – Square Rule",
+  "category": "cr-books",
+  "price": 145,
+  "was": 180,
+  "image": "cr-80-square.webp"
+ },
+ {
+  "id": 64,
+  "slug": "atlas-cr-120-pages-single-rule",
+  "name": "Atlas CR 120 Pages – Single Rule",
+  "category": "cr-books",
+  "price": 210,
+  "was": 260,
+  "image": "cr-120-single.webp"
+ },
+ {
+  "id": 65,
+  "slug": "atlas-cr-120-pages-square-rule",
+  "name": "Atlas CR 120 Pages – Square Rule",
+  "category": "cr-books",
+  "price": 210,
+  "was": 260,
+  "image": "cr-120-square.webp"
+ },
+ {
+  "id": 66,
+  "slug": "atlas-cr-160-pages-single-rule",
+  "name": "Atlas CR 160 Pages – Single Rule",
+  "category": "cr-books",
+  "price": 290,
+  "was": 360,
+  "image": "cr-160-single.webp"
+ },
+ {
+  "id": 67,
+  "slug": "atlas-cr-160-pages-square-rule",
+  "name": "Atlas CR 160 Pages – Square Rule",
+  "category": "cr-books",
+  "price": 290,
+  "was": 360,
+  "image": "cr-160-square.webp"
+ },
+ {
+  "id": 68,
+  "slug": "atlas-cr-200-pages-single-rule",
+  "name": "Atlas CR 200 Pages – Single Rule",
+  "category": "cr-books",
+  "price": 355,
+  "was": 440,
+  "image": "cr-200-single.webp"
+ },
+ {
+  "id": 69,
+  "slug": "atlas-cr-200-pages-square-rule",
+  "name": "Atlas CR 200 Pages – Square Rule",
+  "category": "cr-books",
+  "price": 355,
+  "was": 440,
+  "image": "cr-200-square.webp"
+ },
+ {
+  "id": 70,
+  "slug": "atlas-ex-80-pages-single-rule",
+  "name": "Atlas EX 80 Pages – Single Rule",
+  "category": "ex-books",
+  "price": 65,
+  "was": 80,
+  "image": "ex-80-single.webp"
+ },
+ {
+  "id": 71,
+  "slug": "atlas-ex-80-pages-square-rule",
+  "name": "Atlas EX 80 Pages – Square Rule",
+  "category": "ex-books",
+  "price": 65,
+  "was": 80,
+  "image": "ex-80-square.webp"
+ },
+ {
+  "id": 72,
+  "slug": "atlas-ex-120-pages-single-rule",
+  "name": "Atlas EX 120 Pages – Single Rule",
+  "category": "ex-books",
+  "price": 105,
+  "was": 130,
+  "image": "ex-120-single.webp"
+ },
+ {
+  "id": 73,
+  "slug": "atlas-ex-120-pages-square-rule",
+  "name": "Atlas EX 120 Pages – Square Rule",
+  "category": "ex-books",
+  "price": 105,
+  "was": 130,
+  "image": "ex-120-square.webp"
+ },
+ {
+  "id": 74,
+  "slug": "atlas-ex-160-pages-single-rule",
+  "name": "Atlas EX 160 Pages – Single Rule",
+  "category": "ex-books",
+  "price": 140,
+  "was": 180,
+  "image": "ex-160-single.webp"
+ },
+ {
+  "id": 75,
+  "slug": "atlas-ex-160-pages-square-rule",
+  "name": "Atlas EX 160 Pages – Square Rule",
+  "category": "ex-books",
+  "price": 140,
+  "was": 180,
+  "image": "ex-160-square.webp"
+ },
+ {
+  "id": 76,
+  "slug": "atlas-ex-200-pages-single-rule",
+  "name": "Atlas EX 200 Pages – Single Rule",
+  "category": "ex-books",
+  "price": 175,
+  "was": 220,
+  "image": "ex-200-single.webp"
+ },
+ {
+  "id": 77,
+  "slug": "atlas-ex-200-pages-square-rule",
+  "name": "Atlas EX 200 Pages – Square Rule",
+  "category": "ex-books",
+  "price": 175,
+  "was": 220,
+  "image": "ex-200-square.webp"
+ },
+ {
+  "id": 78,
+  "slug": "atlas-white-x-bottle",
+  "name": "Atlas White X Bottle",
+  "category": "correction-supplies",
+  "price": 160,
+  "image": "01.webp"
+ },
+ {
+  "id": 79,
+  "slug": "atlas-white-x-colour-pen",
+  "name": "Atlas White X Colour Pen",
+  "category": "correction-supplies",
+  "price": 150,
+  "image": "02.webp"
+ },
+ {
+  "id": 80,
+  "slug": "fabric-paint",
+  "name": "Fabric Paint",
+  "category": "clay-art",
+  "price": 160,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Green",
+    "Red",
+    "Blue",
+    "Pink",
+    "Purple",
+    "Yellow",
+    "White",
+    "Dark Red",
+    "Magenta",
+    "Silver"
+   ]
+  },
+  "image": "03.webp"
+ },
+ {
+  "id": 81,
+  "slug": "finger-paint",
+  "name": "Finger Paint",
+  "category": "clay-art",
+  "price": 210,
+  "image": "04.webp"
+ },
+ {
+  "id": 82,
+  "slug": "atlas-white-x-correction-pen",
+  "name": "Atlas White X Correction Pen",
+  "category": "correction-supplies",
+  "price": 130,
+  "image": "05.webp"
+ },
+ {
+  "id": 83,
+  "slug": "atlas-12-inch-ruler",
+  "name": "Atlas 12-inch Ruler",
+  "category": "math-instruments",
+  "price": 80,
+  "image": "06.webp"
+ },
+ {
+  "id": 84,
+  "slug": "painting-brush",
+  "name": "Painting Brush",
+  "category": "clay-art",
+  "price": 50,
+  "image": "07.webp"
+ },
+ {
+  "id": 85,
+  "slug": "nataraj-6-inch-ruler",
+  "name": "Nataraj 6-inch Ruler",
+  "category": "math-instruments",
+  "price": 60,
+  "image": "08.webp"
+ },
+ {
+  "id": 86,
+  "slug": "atlas-6-inch-ruler",
+  "name": "Atlas 6-inch Ruler",
+  "category": "math-instruments",
+  "price": 45,
+  "image": "09.webp"
+ },
+ {
+  "id": 87,
+  "slug": "metal-12-inch-ruler",
+  "name": "Metal 12-inch Ruler",
+  "category": "math-instruments",
+  "price": 50,
+  "image": "10.webp"
+ },
+ {
+  "id": 88,
+  "slug": "1m-wooden-ruler",
+  "name": "1m Wooden Ruler",
+  "category": "math-instruments",
+  "price": 190,
+  "image": "11.webp"
+ },
+ {
+  "id": 89,
+  "slug": "flexible-ruler",
+  "name": "Flexible Ruler",
+  "category": "math-instruments",
+  "price": 70,
+  "image": "12.webp"
+ },
+ {
+  "id": 90,
+  "slug": "correction-tape",
+  "name": "Correction Tape",
+  "category": "correction-supplies",
+  "price": 130,
+  "image": "13.webp"
+ },
+ {
+  "id": 91,
+  "slug": "homerun-ruler-set",
+  "name": "Homerun Ruler Set",
+  "category": "math-instruments",
+  "price": 190,
+  "image": "14.webp"
+ },
+ {
+  "id": 92,
+  "slug": "atlas-chooty-gel-pen-set",
+  "name": "Atlas Chooty Gel Pen Set",
+  "category": "pens",
+  "price": 300,
+  "image": "15.webp"
+ },
+ {
+  "id": 93,
+  "slug": "ice-cream-craft-sticks",
+  "name": "Ice Cream Craft Sticks",
+  "category": "clay-art",
+  "price": 180,
+  "image": "16.webp"
+ },
+ {
+  "id": 94,
+  "slug": "homerun-exam-compass",
+  "name": "Homerun Exam Compass",
+  "category": "math-instruments",
+  "price": 280,
+  "image": "17.webp"
+ },
+ {
+  "id": 95,
+  "slug": "educational-abacus-4-bars",
+  "name": "Educational Abacus 4 Bars",
+  "category": "math-instruments",
+  "price": 360,
+  "image": "18.webp"
+ },
+ {
+  "id": 96,
+  "slug": "design-ruler",
+  "name": "Design Ruler",
+  "category": "math-instruments",
+  "price": 80,
+  "image": "19.webp"
+ },
+ {
+  "id": 97,
+  "slug": "book-cover-roll-5m",
+  "name": "Book Cover Roll 5m",
+  "category": "book-covers",
+  "price": 260,
+  "image": "20.webp"
+ },
+ {
+  "id": 98,
+  "slug": "abacus-3-bars",
+  "name": "Abacus 3 Bars",
+  "category": "math-instruments",
+  "price": 325,
+  "image": "21.webp"
+ },
+ {
+  "id": 99,
+  "slug": "abacus-2-bars",
+  "name": "Abacus 2 Bars",
+  "category": "math-instruments",
+  "price": 260,
+  "image": "22.webp"
+ },
+ {
+  "id": 100,
+  "slug": "banner-paint",
+  "name": "Banner Paint",
+  "category": "clay-art",
+  "price": 265,
+  "image": "23.webp"
+ },
+ {
+  "id": 101,
+  "slug": "atlas-scissors",
+  "name": "Atlas Scissors",
+  "category": "office-stationery",
+  "price": 120,
+  "image": "24.webp"
+ },
+ {
+  "id": 102,
+  "slug": "geometric-solids-set",
+  "name": "Geometric Solids Set",
+  "category": "math-instruments",
+  "price": 380,
+  "image": "25.webp"
+ },
+ {
+  "id": 103,
+  "slug": "atlas-exam-answer-sheets-a4-100",
+  "name": "Atlas Exam Answer Sheets A4 100",
+  "category": "paper-maps",
+  "price": 280,
+  "image": "26.webp"
+ },
+ {
+  "id": 104,
+  "slug": "atlas-writing-papers-a4-100",
+  "name": "Atlas Writing Papers A4 100",
+  "category": "paper-maps",
+  "price": 280,
+  "image": "28.webp"
+ },
+ {
+  "id": 105,
+  "slug": "party-candles",
+  "name": "Party Candles",
+  "category": "birthday-party",
+  "price": 160,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Blue",
+    "Gold"
+   ]
+  },
+  "image": "37.webp"
+ },
+ {
+  "id": 106,
+  "slug": "birthday-banner",
+  "name": "Birthday Banner",
+  "category": "birthday-party",
+  "price": 380,
+  "image": "39.webp"
+ },
+ {
+  "id": 107,
+  "slug": "happy-birthday-letter-candles",
+  "name": "Happy Birthday Letter Candles",
+  "category": "birthday-party",
+  "price": 280,
+  "image": "40.webp"
+ },
+ {
+  "id": 108,
+  "slug": "birthday-candle-set",
+  "name": "Birthday Candle Set",
+  "category": "birthday-party",
+  "price": 80,
+  "image": "41.webp"
+ },
+ {
+  "id": 109,
+  "slug": "kids-umbrella",
+  "name": "Kids Umbrella",
+  "category": "umbrellas",
+  "price": 1090,
+  "image": "42.webp"
+ },
+ {
+  "id": 110,
+  "slug": "diamond-umbrella",
+  "name": "Diamond Umbrella",
+  "category": "umbrellas",
+  "price": 1070,
+  "image": "43.webp"
+ },
+ {
+  "id": 111,
+  "slug": "birthday-candle-set-metallic",
+  "name": "Birthday Candle Set – Metallic",
+  "category": "birthday-party",
+  "price": 80,
+  "image": "44.webp"
+ },
+ {
+  "id": 112,
+  "slug": "atlas-graph-paper-a4-2mm",
+  "name": "Atlas Graph Paper A4 2mm",
+  "category": "paper-maps",
+  "price": 5,
+  "options": {
+   "label": "Pack size",
+   "values": [
+    "Single sheet",
+    "Packet (100 sheets)"
+   ]
+  },
+  "image": "45.webp"
+ },
+ {
+  "id": 113,
+  "slug": "umbrella",
+  "name": "Umbrella",
+  "category": "umbrellas",
+  "price": 1290,
+  "image": "46.webp"
+ },
+ {
+  "id": 114,
+  "slug": "sri-lanka-map",
+  "name": "Sri Lanka Map",
+  "category": "paper-maps",
+  "price": 5,
+  "image": "47.webp"
+ },
+ {
+  "id": 115,
+  "slug": "brown-paper-sheet",
+  "name": "Brown Paper Sheet",
+  "category": "paper-maps",
+  "price": 60,
+  "image": "48.webp"
+ },
+ {
+  "id": 116,
+  "slug": "world-map",
+  "name": "World Map",
+  "category": "paper-maps",
+  "price": 5,
+  "image": "49.webp"
+ },
+ {
+  "id": 117,
+  "slug": "atlas-aqua-water-bottle",
+  "name": "Atlas Aqua Water Bottle",
+  "category": "water-bottles",
+  "price": 990,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Black",
+    "Blue",
+    "Pink"
+   ]
+  },
+  "image": "50.webp"
+ },
+ {
+  "id": 118,
+  "slug": "activa-lite-water-bottle",
+  "name": "Activa Lite Water Bottle",
+  "category": "water-bottles",
+  "price": 600,
+  "image": "51.webp"
+ },
+ {
+  "id": 119,
+  "slug": "atlas-jumbo-water-bottle",
+  "name": "Atlas Jumbo Water Bottle",
+  "category": "water-bottles",
+  "price": 680,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Blue",
+    "Silver"
+   ]
+  },
+  "image": "52.webp"
+ },
+ {
+  "id": 120,
+  "slug": "atlas-xl-water-bottle",
+  "name": "Atlas XL Water Bottle",
+  "category": "water-bottles",
+  "price": 1600,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "White",
+    "Green"
+   ]
+  },
+  "image": "53.webp"
+ },
+ {
+  "id": 121,
+  "slug": "atlas-water-bottle",
+  "name": "Atlas Water Bottle",
+  "category": "water-bottles",
+  "price": 450,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Pink",
+    "Yellow",
+    "Blue"
+   ]
+  },
+  "image": "54.webp"
+ },
+ {
+  "id": 122,
+  "slug": "stainless-steel-water-bottle",
+  "name": "Stainless Steel Water Bottle",
+  "category": "water-bottles",
+  "price": 770,
+  "image": "55.webp"
+ },
+ {
+  "id": 123,
+  "slug": "atlas-eco-fit-water-bottle",
+  "name": "Atlas Eco Fit Water Bottle",
+  "category": "water-bottles",
+  "price": 400,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Green",
+    "Blue",
+    "Yellow",
+    "Pink"
+   ]
+  },
+  "image": "56.webp"
+ },
+ {
+  "id": 124,
+  "slug": "stainless-steel-water-bottle-flask-style",
+  "name": "Stainless Steel Water Bottle Flask Style",
+  "category": "water-bottles",
+  "price": 1260,
+  "image": "57.webp"
+ },
+ {
+  "id": 125,
+  "slug": "atlas-lunch-box",
+  "name": "Atlas Lunch Box",
+  "category": "lunch-boxes",
+  "price": 660,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Green",
+    "Purple",
+    "Blue"
+   ]
+  },
+  "image": "58.webp"
+ },
+ {
+  "id": 126,
+  "slug": "atlas-transparent-lunch-box",
+  "name": "Atlas Transparent Lunch Box",
+  "category": "lunch-boxes",
+  "price": 640,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Orange",
+    "Blue",
+    "Purple"
+   ]
+  },
+  "image": "59.webp"
+ },
+ {
+  "id": 127,
+  "slug": "atlas-lunch-box-small",
+  "name": "Atlas Lunch Box Small",
+  "category": "lunch-boxes",
+  "price": 330,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Pink",
+    "Yellow",
+    "Red",
+    "Blue"
+   ]
+  },
+  "image": "60.webp"
+ },
+ {
+  "id": 128,
+  "slug": "atlas-kids-bentgo-compartment-lunch-box",
+  "name": "Atlas Kids Bentgo Compartment Lunch Box",
+  "category": "lunch-boxes",
+  "price": 890,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Orange",
+    "Pink",
+    "Yellow",
+    "Silver"
+   ]
+  },
+  "image": "61.webp"
+ },
+ {
+  "id": 129,
+  "slug": "colour-glitter-sheet",
+  "name": "Colour Glitter Sheet",
+  "category": "clay-art",
+  "price": 70,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Gold",
+    "Silver",
+    "Red",
+    "Yellow",
+    "Blue",
+    "Green",
+    "Orange",
+    "Pink",
+    "Purple",
+    "White",
+    "Navy Blue"
+   ]
+  },
+  "image": "62.webp"
+ },
+ {
+  "id": 130,
+  "slug": "a4-colour-foam-board",
+  "name": "A4 colour foam board",
+  "category": "paper-maps",
+  "price": 40,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Yellow",
+    "Pink",
+    "Red",
+    "Green",
+    "White",
+    "Purple",
+    "Blue",
+    "Black"
+   ]
+  },
+  "image": "63.webp"
+ },
+ {
+  "id": 131,
+  "slug": "birthday-number-candle",
+  "name": "Birthday Number Candle",
+  "category": "birthday-party",
+  "price": 70,
+  "options": {
+   "label": "Number",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  "image": "27.webp"
+ },
+ {
+  "id": 132,
+  "slug": "carrom-board",
+  "name": "Carrom Board",
+  "category": "sports-items",
+  "price": 2475,
+  "was": 2750,
+  "image": "new-01.webp"
+ },
+ {
+  "id": 133,
+  "slug": "jump-rope",
+  "name": "Jump Rope",
+  "category": "sports-items",
+  "price": 180,
+  "image": "new-02.webp"
+ },
+ {
+  "id": 134,
+  "slug": "atlas-school-bag",
+  "name": "Atlas School Bag",
+  "category": "school-bags",
+  "price": 3060,
+  "was": 3400,
+  "image": "new-03.webp"
+ },
+ {
+  "id": 135,
+  "slug": "scissors-large",
+  "name": "Scissors Large",
+  "category": "office-stationery",
+  "price": 330,
+  "image": "new-04.webp"
+ },
+ {
+  "id": 136,
+  "slug": "kids-school-bag",
+  "name": "Kids School Bag",
+  "category": "school-bags",
+  "price": 2385,
+  "was": 2650,
+  "image": "new-05.webp"
+ },
+ {
+  "id": 137,
+  "slug": "kids-school-bag-2",
+  "name": "Kids School Bag 2",
+  "category": "school-bags",
+  "price": 3465,
+  "was": 3850,
+  "image": "new-06.webp"
+ },
+ {
+  "id": 138,
+  "slug": "biaootoo-school-bag",
+  "name": "Biaootoo School Bag",
+  "category": "school-bags",
+  "price": 3555,
+  "was": 3950,
+  "image": "new-07.webp"
+ },
+ {
+  "id": 139,
+  "slug": "school-bag-1",
+  "name": "School Bag 1",
+  "category": "school-bags",
+  "price": 4455,
+  "was": 4950,
+  "image": "new-08.webp"
+ },
+ {
+  "id": 140,
+  "slug": "sport-bag",
+  "name": "Sport Bag",
+  "category": "school-bags",
+  "price": 4005,
+  "was": 4450,
+  "image": "new-09.webp"
+ },
+ {
+  "id": 141,
+  "slug": "wini-3-cricket-ball",
+  "name": "Wini 3 Cricket Ball",
+  "category": "sports-items",
+  "price": 2200,
+  "image": "new-10.webp"
+ },
+ {
+  "id": 142,
+  "slug": "wini-4-cricket-ball",
+  "name": "Wini 4 Cricket Ball",
+  "category": "sports-items",
+  "price": 1950,
+  "image": "new-11.webp"
+ },
+ {
+  "id": 143,
+  "slug": "badminton-plastic-shuttlecock",
+  "name": "Badminton Plastic Shuttlecock",
+  "category": "sports-items",
+  "price": 80,
+  "image": "new-12.webp"
+ },
+ {
+  "id": 144,
+  "slug": "beach-ball",
+  "name": "Beach Ball",
+  "category": "sports-items",
+  "price": 150,
+  "image": "new-13.webp"
+ },
+ {
+  "id": 145,
+  "slug": "cricket-ball-tin-1",
+  "name": "Cricket Ball Tin 1",
+  "category": "sports-items",
+  "price": 1650,
+  "options": {
+   "label": "Pack size",
+   "values": [
+    "Full tin (3 balls)",
+    "Single ball"
+   ]
+  },
+  "image": "new-14.webp"
+ },
+ {
+  "id": 146,
+  "slug": "cricket-bat-2",
+  "name": "Cricket Bat 2",
+  "category": "sports-items",
+  "price": 1750,
+  "image": "new-15.webp"
+ },
+ {
+  "id": 147,
+  "slug": "cricket-bat-1",
+  "name": "Cricket Bat 1",
+  "category": "sports-items",
+  "price": 2350,
+  "image": "new-16.webp"
+ },
+ {
+  "id": 148,
+  "slug": "cricket-bat-3",
+  "name": "Cricket Bat 3",
+  "category": "sports-items",
+  "price": 1950,
+  "image": "new-17.webp"
+ },
+ {
+  "id": 149,
+  "slug": "management-file",
+  "name": "Management File",
+  "category": "office-stationery",
+  "price": 120,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Blue",
+    "Green"
+   ]
+  },
+  "image": "new-18.webp"
+ },
+ {
+  "id": 150,
+  "slug": "office-file",
+  "name": "Office File",
+  "category": "office-stationery",
+  "price": 100,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Green",
+    "Silver",
+    "Red",
+    "Blue"
+   ]
+  },
+  "image": "new-19.webp"
+ },
+ {
+  "id": 151,
+  "slug": "flower-vase-3",
+  "name": "Flower Vase 3",
+  "category": "gift-items",
+  "price": 520,
+  "image": "new-20.webp"
+ },
+ {
+  "id": 152,
+  "slug": "clear-bag",
+  "name": "Clear Bag",
+  "category": "office-stationery",
+  "price": 70,
+  "image": "new-21.webp"
+ },
+ {
+  "id": 153,
+  "slug": "flower-vase-2",
+  "name": "Flower Vase 2",
+  "category": "gift-items",
+  "price": 650,
+  "image": "new-22.webp"
+ },
+ {
+  "id": 154,
+  "slug": "snow-spray",
+  "name": "Snow Spray",
+  "category": "birthday-party",
+  "price": 260,
+  "image": "new-23.webp"
+ },
+ {
+  "id": 155,
+  "slug": "glue-gun",
+  "name": "Glue Gun",
+  "category": "glue-adhesives",
+  "price": 590,
+  "image": "new-24.webp"
+ },
+ {
+  "id": 156,
+  "slug": "flower-vase-1",
+  "name": "Flower Vase 1",
+  "category": "gift-items",
+  "price": 750,
+  "image": "new-25.webp"
+ },
+ {
+  "id": 157,
+  "slug": "party-popper-large",
+  "name": "Party Popper Large",
+  "category": "birthday-party",
+  "price": 425,
+  "image": "new-26.webp"
+ },
+ {
+  "id": 158,
+  "slug": "party-popper-small",
+  "name": "Party Popper Small",
+  "category": "birthday-party",
+  "price": 385,
+  "image": "new-27.webp"
+ },
+ {
+  "id": 159,
+  "slug": "magic-amulet-pencil-box",
+  "name": "Magic Amulet Pencil Box",
+  "category": "pencil-cases",
+  "price": 650,
+  "image": "new-28.webp"
+ },
+ {
+  "id": 160,
+  "slug": "marvel-big-purse",
+  "name": "Marvel Big Purse",
+  "category": "pencil-cases",
+  "price": 300,
+  "image": "new-29.webp"
+ },
+ {
+  "id": 161,
+  "slug": "pencil-box-small",
+  "name": "Pencil Box Small",
+  "category": "pencil-cases",
+  "price": 580,
+  "image": "new-30.webp"
+ },
+ {
+  "id": 162,
+  "slug": "girls-wallet",
+  "name": "Girls Wallet",
+  "category": "gift-items",
+  "price": 1150,
+  "image": "new-31.webp"
+ },
+ {
+  "id": 163,
+  "slug": "pencil-box",
+  "name": "Pencil Box",
+  "category": "pencil-cases",
+  "price": 470,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Pink",
+    "Purple"
+   ]
+  },
+  "image": "new-32.webp"
+ },
+ {
+  "id": 164,
+  "slug": "girls-wallet-black",
+  "name": "Girls Wallet Black",
+  "category": "gift-items",
+  "price": 470,
+  "image": "new-33.webp"
+ },
+ {
+  "id": 165,
+  "slug": "army-pencil-purse",
+  "name": "Army Pencil Purse",
+  "category": "pencil-cases",
+  "price": 360,
+  "image": "new-34.webp"
+ },
+ {
+  "id": 166,
+  "slug": "pencil-purse",
+  "name": "Pencil Purse",
+  "category": "pencil-cases",
+  "price": 250,
+  "image": "new-35.webp"
+ },
+ {
+  "id": 167,
+  "slug": "moose-pencil-purse",
+  "name": "Moose Pencil Purse",
+  "category": "pencil-cases",
+  "price": 240,
+  "image": "new-36.webp"
+ },
+ {
+  "id": 168,
+  "slug": "a4-colour-sheet",
+  "name": "A4 Colour Sheet",
+  "category": "paper-maps",
+  "price": 10,
+  "options": {
+   "label": "Colour",
+   "values": [
+    "Red",
+    "Yellow",
+    "Dark Blue",
+    "Cyan",
+    "Orange",
+    "Pink",
+    "Lime Green",
+    "Black",
+    "Dark Purple",
+    "Lavender"
+   ]
+  },
+  "image": "a4-colour-sheet.webp"
+ },
+ {
+  "id": 169,
+  "slug": "paper-cutter",
+  "name": "Paper Cutter",
+  "category": "office-stationery",
+  "price": 90,
+  "image": "batch18-01.webp"
+ },
+ {
+  "id": 170,
+  "slug": "atlas-super-glue",
+  "name": "Atlas Super Glue",
+  "category": "glue-adhesives",
+  "price": 85,
+  "image": "atlas-super-glue-clean.png"
+ },
+ {
+  "id": 171,
+  "slug": "paper-cutter-small-1",
+  "name": "Paper Cutter Small 1",
+  "category": "office-stationery",
+  "price": 120,
+  "image": "batch18-03.webp"
+ },
+ {
+  "id": 172,
+  "slug": "gift-bags",
+  "name": "Gift Bags",
+  "category": "gift-items",
+  "price": 290,
+  "image": "batch18-04.webp"
+ },
+ {
+  "id": 173,
+  "slug": "birthday-cards",
+  "name": "Birthday Cards",
+  "category": "gift-items",
+  "price": 150,
+  "image": "batch18-05.webp"
+ },
+ {
+  "id": 174,
+  "slug": "paper-cutter-small-2",
+  "name": "Paper Cutter Small 2",
+  "category": "office-stationery",
+  "price": 70,
+  "image": "batch18-06.webp"
+ },
+ {
+  "id": 175,
+  "slug": "formula-racer",
+  "name": "Formula Racer",
+  "category": "toys",
+  "price": 650,
+  "image": "batch18-07.webp"
+ },
+ {
+  "id": 176,
+  "slug": "rechargeable-torch",
+  "name": "Rechargeable Torch",
+  "category": "gift-items",
+  "price": 850,
+  "image": "batch18-08.webp"
+ },
+ {
+  "id": 177,
+  "slug": "city-truck",
+  "name": "City Truck",
+  "category": "toys",
+  "price": 1250,
+  "image": "batch18-09.webp"
+ },
+ {
+  "id": 178,
+  "slug": "super-moto",
+  "name": "Super Moto",
+  "category": "toys",
+  "price": 2100,
+  "image": "batch18-10.webp"
+ },
+ {
+  "id": 179,
+  "slug": "mini-airbus",
+  "name": "Mini Airbus",
+  "category": "toys",
+  "price": 875,
+  "image": "batch18-11.webp"
+ },
+ {
+  "id": 180,
+  "slug": "swing-car",
+  "name": "Swing Car",
+  "category": "toys",
+  "price": 650,
+  "image": "batch18-12.webp"
+ },
+ {
+  "id": 181,
+  "slug": "building-boxes",
+  "name": "Building Boxes",
+  "category": "toys",
+  "price": 350,
+  "image": "batch18-13.webp"
+ },
+ {
+  "id": 182,
+  "slug": "flower-bouquet-1",
+  "name": "Flower Bouquet 1",
+  "category": "gift-items",
+  "price": 650,
+  "image": "batch18-14.webp"
+ },
+ {
+  "id": 183,
+  "slug": "vintage-train",
+  "name": "Vintage Train",
+  "category": "toys",
+  "price": 1650,
+  "image": "batch18-15.webp"
+ },
+ {
+  "id": 184,
+  "slug": "flower-bouquet-3",
+  "name": "Flower Bouquet 3",
+  "category": "gift-items",
+  "price": 700,
+  "image": "batch18-16.webp"
+ },
+ {
+  "id": 185,
+  "slug": "flower-bouquet-4",
+  "name": "Flower Bouquet 4",
+  "category": "gift-items",
+  "price": 150,
+  "image": "batch18-17.webp"
+ },
+ {
+  "id": 186,
+  "slug": "flower-bouquet-2",
+  "name": "Flower Bouquet 2",
+  "category": "gift-items",
+  "price": 550,
+  "image": "batch18-18.webp"
+ }
+]
